@@ -1,0 +1,74 @@
+{
+  "id": "t05",
+  "question": "What did you tell Singaporeans after the 1964 racial riots?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "When we reflect on the painful events of July and September 1964, when innocent people were butchered and maimed simply because of their race, we must remember how terribly vulnerable we were [S1]. At that time, the police were out of our control and the army was not at our disposition [S2]. \n\nThe continuous tension, curfews, deserted markets, and the bitterness of racial domination deeply transformed the attitudes of our people [S1, S2]. It taught us a harsh lesson about the dangers of communal intimidation and reckless politicking that plays on the prejudices of race, language, religion, and culture [S1, S2]. \n\nWe learned that we had to be patient, but firmly uncompromising on gut issues involving race, language, religion, and culture [S3]. That harrowing experience forged a deep and abiding resolve to cast aside those divisions, without which we never could have survived or built a nation [S2].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19800120",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE PAP 25TH ANNIVERSARY RALLY HELD AT THE NATIONAL THEATRE ON 20 JAN 1980 HISTORY IS NOT MADE THE WAY IT IS WRITTEN To understand the present and anticipate the future, one mu",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800120.pdf",
+      "snippet": "learned the sharp lessons of the politics of communal intimidation. Singaporeans – there were none really, then – the peoples of Singapore would have stayed mesmerized, trapped by Marxist slogans ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19800120",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE PAP 25TH ANNIVERSARY RALLY HELD AT THE NATIONAL THEATRE ON 20 JAN 1980 HISTORY IS NOT MADE THE WAY IT IS WRITTEN To understand the present and anticipate the future, one mu",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800120.pdf",
+      "snippet": "people left their offices, collected their children from the schools to bring them to the safety of their homes before the curfew came down. People learned to store up tinned ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19800120",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE PAP 25TH ANNIVERSARY RALLY HELD AT THE NATIONAL THEATRE ON 20 JAN 1980 HISTORY IS NOT MADE THE WAY IT IS WRITTEN To understand the present and anticipate the future, one mu",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800120.pdf",
+      "snippet": "build their treatises on this one climacteric which triggered off a Singaporean entity. It started with the riots in 1964 when the police were out of our control and the ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "threat to Singapore will again become serious. Communalism is a latent problem in the make-up of our population. Communalists and religious fanatics can, from time to time, work up racial ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19640406",
+      "title": "SPEECH AT A RALLY AT SERDANG BATU, KUALA LUMPUR, ON MONDAY, 6TH APRIL, 1964",
+      "year": 1964,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19640406.pdf",
+      "snippet": "UMNO which is based on rural mass support, to adopt an economic 8 lky/1964/lky0406.doc and taxation policy which will close the bridge between the haves and the havenots in Malaysia, ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19640406",
+      "title": "SPEECH AT A RALLY AT SERDANG BATU, KUALA LUMPUR, ON MONDAY, 6TH APRIL, 1964",
+      "year": 1964,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19640406.pdf",
+      "snippet": "must work towards the integration of our various communities into one national whole. We must encourage people in thinking less in terms of their racial origin, and more in terms ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['1964 racial riots speech', 'Lee Kuan Yew racial harmony 1964', 'Singapore racial tension 1964']",
+    "retrieved=lky19800120#5,lky19800120#6,lky19800120#7,lky19870702#4,lky19640406#8,lky19640406#9"
+  ],
+  "retrieval_hit": false,
+  "labels_ingested": [
+    "lky19640726"
+  ]
+}

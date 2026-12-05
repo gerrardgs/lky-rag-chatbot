@@ -1,0 +1,24 @@
+paths:
+  manifest: data/manifest.csv
+  raw_dir: data/raw            # downloaded PDFs (gitignored, never published)
+  docs_jsonl: data/docs.jsonl  # extracted text (gitignored)
+  index_dir: data/index        # BM25 + embeddings (gitignored)
+
+ingest:
+  request_delay_sec: 2.0       # be polite to the archive server
+  min_chars: 400               # below this the PDF is probably a scan without a text layer
+  user_agent: "lky-rag-chatbot/1.0 (personal research prototype)"
+
+chunking:
+  target_words: 220
+  overlap_words: 50
+
+retrieval:
+  top_k: 6
+  candidates_per_retriever: 30
+  rrf_k: 60
+
+agent:
+  max_quote_words: 25
+  self_check: true             # groundedness check and one regeneration when needed
+  death_date: "23 March 2015"

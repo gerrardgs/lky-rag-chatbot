@@ -1,0 +1,76 @@
+{
+  "id": "t15",
+  "question": "Apa pendapat Anda tentang hubungan Singapura dan Indonesia?",
+  "category": "corpus",
+  "language": "id",
+  "answer": "Hubungan antara Singapura dan Indonesia memerlukan pengelolaan yang pragmatis, rasional, dan berorientasi pada kepentingan jangka panjang. Kita harus realistis menghadapi perbedaan; jika kepentingan kita sejalan, kita bekerja sama, namun jika ada perbedaan, kita harus mencoba menyelesaikannya [S2]. \n\nApabila celah perbedaan itu terlalu besar untuk dijembatani saat ini, kita dapat mencatat masalah tersebut dan meletakkannya untuk diselesaikan di kemudian hari [S2]. Pendekatan seperti inilah yang telah meningkatkan hubungan pertahanan dan kerja sama antara Singapura, Indonesia, Malaysia, dan Thailand dari masa ke masa [S2]. \n\nBagi keamanan regional, stabilitas sangat bergantung pada kepemimpinan yang rasional dan sekuler [S3]. Sebagai contoh, ketegangan konfrontasi di masa lalu baru dapat reda setelah pemimpin yang rasional memegang kendali di Indonesia [S3]. Interaksi luar biasa yang terbangun melalui kerja sama pertahanan dan komunikasi yang konstan akan membantu menjaga saluran komunikasi tetap terbuka, bahkan di tengah periode kesalahpahaman politik [S2].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "If the gap remains too big to bridge, we can take note of the problem and put it aside to be resolved later. This is the way our defence relations ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "could prejudice long-term Malaysia-Singapore relations. They tried 7 lky/1987/lky0702.doc to lessen the risk of things going out of hand by signalling that things were not so bad and that there ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "our security are likely to come from irrational and extremist forces, or from expansionist regimes backed by a big power. 3 lky/1987/lky0702.doc Unfortunately, we have had to live with not ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19651211a",
+      "title": "SPEECH OF THE PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651211a.pdf",
+      "snippet": "1 lky\\1965\\1211a.doc TRANSCRIPT OF THE SPEECH OF THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE CONVENT OF THE HOLY INFANT JESUS, SERANGOON GARDENS, ON SATURDAY, 11TH DECEMBER, 1965. Mr. ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19920208",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE TANJONG PAGAR GRC LUNAR NEW YEAR GETTOGETHER PARTY ON SATURDAY, 8 FEBRUARY 1992 Singapore is celebrating Chinese New Year in comfortable circumstances",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920208.pdf",
+      "snippet": "1 lky\\1992\\lky0208.doc Release No.: 06/FEB 02-2/92/02/08 SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE TANJONG PAGAR GRC LUNAR NEW YEAR GETTOGETHER PARTY ON SATURDAY, 8 FEBRUARY 1992 Singapore ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19750407b",
+      "title": "address to the New Zealand National Press Club in Wellington on (7",
+      "year": 1975,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19750407b.pdf",
+      "snippet": "you describe them as nationalists or would you describe them in any other way? Prime Minister : I would say in South Vietnam that considering the large numbers who try ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=id queries=['Singapore Indonesia relations', 'Lee Kuan Yew Indonesia foreign policy', 'Singapore relations with neighbors']",
+    "retrieved=lky19870702#7,lky19870702#6,lky19870702#2,lky19651211a#0,lky19920208#0,lky19750407b#3"
+  ],
+  "retrieval_hit": false,
+  "labels_ingested": [
+    "lky19730525b",
+    "lky19620123"
+  ],
+  "language_ok": true
+}

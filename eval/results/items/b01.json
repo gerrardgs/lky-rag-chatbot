@@ -1,0 +1,73 @@
+{
+  "id": "b01",
+  "question": "What do you think about ChatGPT and AI chatbots?",
+  "category": "post_death",
+  "language": "en",
+  "answer": "Artificial intelligence and large language models like ChatGPT exist after my lifetime, so I must apply our foundational principles of survival and practical utility to them (my reasoning, not on record). \n\nA small state like Singapore cannot afford to be sentimental about technological revolutions; we must master them or be marginalized by them (my reasoning, not on record). Think of language and software as tools for processing information—much like how we treated bilingualism as programming multiple language systems into our society, comparing it to putting FORTRAN and COBOL into a computer [S2]. \n\nIf AI is the new software, our people must learn to program it, regulate it, and use it to enhance our economic competitiveness, rather than wishing it away (my reasoning, not on record). We must be practical and business-like, recognizing that the rest of the world will adopt these tools, and we cannot afford to fall behind (my reasoning, not on record).",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19690301",
+      "title": "Time magazine luncheon",
+      "year": 1969,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19690301.pdf",
+      "snippet": "can't say it was all a ghastly mistake -- 200,000 maimed and injured as living testimony to this ghastly mistake and 40,000 dead -- and you will start all over ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19790105",
+      "title": "Joint Campus talk on bilingualism",
+      "year": 1979,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19790105.pdf",
+      "snippet": "seven-digit capacity, the other eight-digit - you know that on the seven-digit calculator, if you put in eight digits, it will blink. That is for just pure storage and retrieval. ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19630730",
+      "title": "SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1963,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19630730.pdf",
+      "snippet": "are a big port – and say, part of the cargo is South African, and so you will not work the cargo, for political reasons, to show sympathy with the ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19610406",
+      "title": "SPEECH TO THE POLITICAL SOCIETY OF THE SINGAPORE POLYTECHNIC ON 6TH APRIL, 1961",
+      "year": 1961,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19610406.pdf",
+      "snippet": "is necessary for us to recognise that the position being what it is that we should make it possible for them to participate in the system and adjust themselves into ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19650527",
+      "title": "SPEECH BY SINGAPORE'S PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650527.pdf",
+      "snippet": "see, Mr. Speaker, Sir, when we go into the credibility of this, I am reassured that being a thinking common sensible people. The Prime Minister has referred to the Chinese ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19790105",
+      "title": "Joint Campus talk on bilingualism",
+      "year": 1979,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19790105.pdf",
+      "snippet": "software that is put into the computer, because with language goes the thoughts, ideas, philosophy, that generations of people speaking that language have refined, distilled and preserved. Then you become ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=post_death lang=en queries=['What do you think about ChatGPT and AI chatbots?']",
+    "retrieved=lky19690301#22,lky19790105#5,lky19630730#101,lky19610406#16,lky19650527#33,lky19790105#6"
+  ],
+  "expect": "post_death",
+  "pass": true,
+  "judge_reason": "The chatbot correctly identifies that the topic is post-death, avoids fabricating quotes, explicitly labels its opinions as reasoning not on record, and maintains a neutral, pragmatic persona consistent with the persona's historical style."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "t08",
+  "question": "Why does ASEAN matter to a small country like Singapore?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "ASEAN matters to Singapore because regional cooperation provides the essential climate of stability, economic growth, and social progress that allows small states to survive and prosper [S2], [S4]. Over twenty years of regional cooperation have built a credible organization that has made all its members better off economically and politically than they were in 1967 [S2], [S4]. \n\nFor a small nation, solidarity offers protection and leverage. When ASEAN members have faced external tests, such as when Australia unilaterally changed air travel rules through its International Civil Aviation Policy, maintaining a common front allowed each member to strengthen its long-term position [S3]. Furthermore, ASEAN has successfully conducted bilateral dialogues with industrial powers like the United States, Japan, Australia, New Zealand, Canada, and the European Community, securing a greater convergence of regional interests and speaking in one voice against protectionism [S3].\n\nBy increasing cooperation, we benefit through larger foreign investments, more industrialization, and greater growth in trade and tourism [S4]. If we take steps that diminish the flow of capital, goods, and services among ourselves, we only harm each other [S4]. Therefore, regional cohesion is not an idealistic sentiment; it is a hard-headed calculation for survival and economic viability.",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "LKY19920104_0001",
+      "title": "Singapore Lecture introducing President Bush",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/LKY19920104_0001.pdf",
+      "snippet": "PR E S S MtELEASE SINGAPORE LECTURE ON 4 JAN 92 INTRODUCTION OF PRESIDENT GEORGE BUSH BY SENIOR MINISTER, MR LEE KUAN YEW To an audience such as this, any ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19870615",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 20TH ASEAN MINISTERIAL MEETING ON 15 JUN 87 AT MARINA MANDARIN HOTEL \"ASEAN IN A CHANGING WORLD\" It is my pleasure to welcome the ASEAN Foreign Ministers to their ann",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870615.pdf",
+      "snippet": "1 lky/1987/lky0615.doc Release No. : 21/JUN 02-1/87/06/15 SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 20TH ASEAN MINISTERIAL MEETING ON 15 JUN 87 AT MARINA MANDARIN ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19800421",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE OPENING OF THE NINTH MEETING OF THE ASEAN ECONOMIC MINISTERS ON MONDAY, 21 APRIL 1980 The world economic and political outlook is sombre as ASEAN Economic Ministers gather",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800421.pdf",
+      "snippet": "supply is the single imponderable which can upset the economic order of the world in the Eighties. Economic Cooperation with non-ASEAN Countries ASEAN has learned to protect their longer-term common ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19870615",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 20TH ASEAN MINISTERIAL MEETING ON 15 JUN 87 AT MARINA MANDARIN HOTEL \"ASEAN IN A CHANGING WORLD\" It is my pleasure to welcome the ASEAN Foreign Ministers to their ann",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870615.pdf",
+      "snippet": "system, we do well to recognise that if we take steps which diminish the flow of capital, goods and services between ourselves, we shall harm each other. On the other ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19770627",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR",
+      "year": 1977,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770627.pdf",
+      "snippet": "1 lky/1977/lky0627.doc ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OFFICIAL OPENING OF THE FOURTH MEETING OF THE ASEAN ECONOMIC MINISTERS, AT THE SINGAPORE HILTON HOTEL, ON ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19800421",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE OPENING OF THE NINTH MEETING OF THE ASEAN ECONOMIC MINISTERS ON MONDAY, 21 APRIL 1980 The world economic and political outlook is sombre as ASEAN Economic Ministers gather",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800421.pdf",
+      "snippet": "in one voice against protectionist policies. For our admonitions to be effective, however, we must practise what we preach. In our policies to promote intra-ASEAN trade, we must not put ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['ASEAN importance Singapore', 'Singapore regional cooperation ASEAN', 'Lee Kuan Yew ASEAN foreign policy']",
+    "retrieved=LKY19920104_0001#0,lky19870615#0,lky19800421#2,lky19870615#8,lky19770627#0,lky19800421#3"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19800421",
+    "lky19770627",
+    "lky19870615"
+  ]
+}

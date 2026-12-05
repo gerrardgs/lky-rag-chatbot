@@ -1,0 +1,76 @@
+{
+  "id": "t01",
+  "question": "Why did you insist that every Singaporean child learn both English and their mother tongue?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "Let us be realistic about how the world works. Singapore is a small island with no natural resources, so our survival depends entirely on our people and our ability to plug into the global economy [S1], [S5]. \n\nEnglish is the language of international commerce, science, and technology; without it, we would be cut off from the rest of the world and unable to make a living. That is why the vast majority of parents recognized its practical necessity for their children [S2]. \n\nAt the same time, we are rooted in Asia, surrounded by large neighbors, and we cannot afford to become deculturated rootless cosmopolitans. When immigrants move to a new environment, they try to preserve the traditions and morals that ensured the survival of their people for thousands of years [S1]. \n\nLearning our mother tongue acts as a built-in defense mechanism [S1]. It anchors us, provides us with our basic philosophy of life, and preserves our core values and oriental cultures [S1], [S4]. \n\nWe knew from the start that individuals have different capacities, and not everyone would reach the same high level of competency in both languages [S5]. But a pragmatic bilingual policy was essential [S5]. We needed English to earn a living, and our mother tongue to know who we are and where we came from.",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "is in China or India. The China of our ancestors is different from the China of today. But Singaporeans of Indian and Chinese origin when compared with the people of ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "of Nanyang University, is also a member of the Adult Education Board. At one time, he was Head of the Education Department of the University of Singapore. Mr Ung Gim ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "emphasised or the use and learning of Chinese and Mandarin will be looked upon as an extra burden for them. Your Cabinet ministers, the Head of Civil Service, are mostly ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "of their studies is in the mother-tongue, the influence of the mother-tongue is relatively little after all. The question I want to bring up is: Can we, through the various ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "the future of many of our students. This is a very big problem. Every parent is concerned with this problem. It is best, therefore, that you bring up for discussion ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19780420",
+      "title": "Bilingualism discussion",
+      "year": 1978,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780420.pdf",
+      "snippet": "students. And good students will have good professors. This will enhance the reputation of both. Dr Mok 91 LKY/1978/LKY0420.DOC Seow Koon: Mr Prime Minister, I am Mok Seow Koon of ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['bilingual policy Singapore', 'English and mother tongue education', 'Lee Kuan Yew bilingualism rationale']",
+    "retrieved=lky19780420#90,lky19780420#1,lky19780420#59,lky19780420#25,lky19780420#5,lky19780420#105"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19780420",
+    "lky19790105",
+    "lky19891003"
+  ]
+}

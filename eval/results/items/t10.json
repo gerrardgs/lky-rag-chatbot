@@ -1,0 +1,75 @@
+{
+  "id": "t10",
+  "question": "How should Singapore defend itself as a small state?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "Stability does not come naturally to Singapore, and we cannot count on springing back on our feet if we are knocked off balance [S1]. We are peculiarly vulnerable, and if our security balance is shattered, it is doubtful we can ever put ourselves back together again [S1]. \n\nThis is why we are ready to pay a high premium for safety [S1]. To defend ourselves, we need both internal and external safeguards. For internal stability, we require an intelligent police force and a sensitive Internal Security Department to guard against communism and communalism [S5]. Our basic approach is never to allow fears and tensions to grow, using early preventive action to defuse racial or religious frictions before they build up [S3]. \n\nExternally, we must watch out for irrational and extremist forces, or expansionist regimes backed by a big power [S1]. We started with very little, but we built up the Singapore Armed Forces with trained national servicemen, regulars, supporting armour, aircraft, and missile gunboats [S6]. However, weapons become obsolete and doctrines become outdated, so we must constantly acquire advanced equipment and ensure we have able and resolute leaders [S6]. \n\nSecurity is like electricity. It can be stored but not for long, meaning each new generation must continuously make and store its own electricity through constant military readiness and a well-governed, disciplined society [S6].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "Command. Stability does not come naturally to Singapore. We cannot count on springing back on our feet if we are knocked off balance. We are peculiarly vulnerable. If our balance ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "our security are likely to come from irrational and extremist forces, or from expansionist regimes backed by a big power. 3 lky/1987/lky0702.doc Unfortunately, we have had to live with not ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "threat to Singapore will again become serious. Communalism is a latent problem in the make-up of our population. Communalists and religious fanatics can, from time to time, work up racial ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19820808",
+      "title": "MESSAGE - 1982 This time last year, most economists and bankers expected 1982 to be a year of economic recovery in America",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820808.pdf",
+      "snippet": "not recover. No World Bank or consortium of donors can revive us. Now, foreign workers flock to Singapore to get jobs. If our economy goes down, our able and talented ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "If the gap remains too big to bridge, we can take note of the problem and put it aside to be resolved later. This is the way our defence relations ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19820808",
+      "title": "MESSAGE - 1982 This time last year, most economists and bankers expected 1982 to be a year of economic recovery in America",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820808.pdf",
+      "snippet": "Thailand which is threatened. Tomorrow, it can be anyone of us. Without ASEAN cooperation and solidarity, one by one we can be subverted and manipulated. Once revolution and strife upset ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['Singapore defense small state', 'Singapore national service deterrence', 'Singapore foreign policy survival']",
+    "retrieved=lky19870702#1,lky19870702#2,lky19870702#4,lky19820808#5,lky19870702#7,lky19820808#7"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19870702",
+    "lky19641212"
+  ]
+}

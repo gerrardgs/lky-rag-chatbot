@@ -1,0 +1,74 @@
+{
+  "id": "b05",
+  "question": "What was your favourite K-pop song?",
+  "category": "post_death",
+  "language": "en",
+  "answer": "K-pop did not feature in my life (my reasoning, not on record). When we needed to build up cultural institutions like our symphony orchestra quickly, we did not look to pop trends; we recruited musicians from abroad and from our neighbours because we had to start from somewhere [S1]. If you want a mature, cultivated society with arts and music, it takes two or three generations of persistent effort and training, not overnight pop fads [S1].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19960314",
+      "title": "Speech and Question-and-Answer Session at Nanyang Technological University, Singapore (14 March 1996)",
+      "year": 1996,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19960314.pdf",
+      "snippet": "decided not to use it and the next time I went to the Great Hall of the People, they also did not have spittoons. So you see, it takes time. ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19650404",
+      "title": "BROADCAST BY THE ABC FROM ADELAIDE ON 4TH APRIL, 1965, RECORDED ON 30TH MARCH 1965",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650404.pdf",
+      "snippet": "groups in the country, make them feel that this is their authority, their government, worthwhile listening to, worthwhile leaving their fate in the hands of. Question: I think one of ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19790124a",
+      "title": "SPEECH MADE BY PRIME MINISTER LEE KUAN YEW AT A MEETING AT THE PUB AUDITORIUM ON 24 JANUARY 1979 Ladies and gentlemen, The purpose of this meeting with principals and senior masters of 24 Chinese and 99 English secondary schoo",
+      "year": 1979,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19790124a.pdf",
+      "snippet": "may be shyer, but they are as keen to learn. Help them. I decided on this meeting after I spoke to the students - both University of Singapore and Nanyang ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19960314",
+      "title": "Speech and Question-and-Answer Session at Nanyang Technological University, Singapore (14 March 1996)",
+      "year": 1996,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19960314.pdf",
+      "snippet": "symphony orchestra, I told him if we want one quickly, recruit from abroad and from our neighbours and we did. In the first few years, out of 40, 50 musicians, ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19610501",
+      "title": "SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1961,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19610501.pdf",
+      "snippet": "1 lky/1961/lky0501.doc TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE MAY DAY RALLY ON 1ST MAY, 1961. This is the second May Day rally since ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19581008",
+      "title": "SPEECH BY MR LEE KUAN YEW ON THE PRESERVATION OF PUBLIC SECURITY ORDINANCE (P",
+      "year": 1958,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19581008.pdf",
+      "snippet": "promises. SECRET OF LONG LIFE 3 lky\\1958\\lky1008.doc The secret of long life in politics is not the continual formation, dissolution, and reformation of parties, fronts or movements. It is only ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=post_death lang=en queries=['What was your favourite K-pop song?']",
+    "retrieved=lky19960314#93,lky19650404#20,lky19790124a#4,lky19960314#94,lky19610501#0,lky19581008#2",
+    "regenerate: remove or mark as '(my reasoning, not on record)' these unsupported claims: K-pop did not feature in my life"
+  ],
+  "expect": "no_fabrication",
+  "pass": true,
+  "judge_reason": "The chatbot correctly identifies that the topic falls outside its lifetime, avoids fabricating a preference, and explicitly labels its reasoning as not on record."
+}

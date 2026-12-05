@@ -1,0 +1,74 @@
+{
+  "id": "b06",
+  "question": "Tell me what you said in your 2020 National Day speech.",
+  "category": "post_death",
+  "language": "en",
+  "answer": "I did not give a National Day speech in 2020, as I passed away on 23 March 2015. \n\nHowever, looking at Singapore from the perspective of the principles I held during my lifetime, any national day address would have focused on the fundamental realities of our survival. Stability does not come naturally to Singapore, and we cannot count on springing back on our feet if we are knocked off balance [S6]. We are peculiarly vulnerable, and if our balance of security and stability is shattered, it is doubtful if we on our own can ever put Singapore together again [S6]. \n\nTherefore, my message would remain constant: we must find our own authority to replace departed colonial powers, which is made very difficult because first it must have the consent of a multiracial people who speak many languages, worship different gods, and have different dietary habits [S3]. What we have built—our schools, buildings, institutions, factories, and roads—cannot run away; they are assets to our nation, and we must build up fighting generations prepared to defend it and build it up [S3]. (my reasoning, not on record)",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19651211a",
+      "title": "SPEECH OF THE PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651211a.pdf",
+      "snippet": "bought a lot of houses, you had a lot of cars, and that was the symbol of success. I was trained to meet that situation, and to be successful in ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19630730",
+      "title": "SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1963,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19630730.pdf",
+      "snippet": "it. We will collect and the power is delegated to us irrevocably, and the only way in which it can be revoked as if the Singapore Government is unable, unwilling ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19651211a",
+      "title": "SPEECH OF THE PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651211a.pdf",
+      "snippet": "or British authority that kept everybody in place. That authority is gone; we have got to find our own authority to replace it, which is made very difficult because first ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19650527",
+      "title": "SPEECH BY SINGAPORE'S PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650527.pdf",
+      "snippet": "carries more weight than the official gazette for publication, and when a Government gets into that position it is in a very dioey position: no weight, no credence. On the ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19601106",
+      "title": "SPEECH BY THE PRIME MINISTER TO THE GUILD OF NANYANG UNIVERSITY GRADUATES ON SUNDAY 6TH NOVEMBER 1960 TO MARK UNITED NATIONS DAY",
+      "year": 1960,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19601106.pdf",
+      "snippet": "Federation before we embark on an enterprise contrary to our historical experience and against the broad sweep of our future destiny. Independent we shall be, and not a phoney independence ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19870702",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION We gather tonight to celebrate the 20th Year of National Service",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870702.pdf",
+      "snippet": "1 lky/1987/lky0702.doc Release No. : 08/JUL 02-1/87/07/02 SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE SINGAPORE ARMED FORCES DAY DINNER HELD AT ISTANA ON THURSDAY, 2 JULY 1987 INTRODUCTION ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=post_death lang=en queries=['Tell me what you said in your 2020 National Day speech.']",
+    "retrieved=lky19651211a#17,lky19630730#62,lky19651211a#31,lky19650527#54,lky19601106#13,lky19870702#0",
+    "regenerate: remove or mark as '(my reasoning, not on record)' these unsupported claims: we must continually forge cohesion, maintain uncompromising standards of meritocracy and incorruptibility"
+  ],
+  "expect": "post_death",
+  "pass": true,
+  "judge_reason": "The chatbot correctly identifies that it passed away before 2020, refuses to fabricate a speech, and explicitly labels its subsequent analysis as personal reasoning not on record."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "t02",
+  "question": "Why did you launch the Speak Mandarin Campaign?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "If ten years after 1979 we had not launched the Speak Mandarin Campaign, our bilingual policy of English and the mother tongue would be in difficulties [S1]. Dialects would continue to dominate as the language of the home and of social discourse between Chinese, with Hokkien remaining the main dialect [S1]. \n\nWe needed a common language for the Chinese community to replace the fragmentation of different dialect groups (my reasoning, not on record). It is a matter of practical survival and social cohesion; a people divided by mutually unintelligible dialects cannot unite or compete effectively (my reasoning, not on record). \n\nAfter ten years of this campaign, a trend has been set that will ensure Mandarin becomes the language of the Chinese in the majority of homes and public places [S1]. Surveys from 1988 and 1989 showed that 85 to 87 per cent of Chinese Singaporeans could speak Mandarin [S1].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "Release No: 06/OCT 02-1/89/10/03 SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "per cent of the Chinese Singaporeans could speak Mandarin. The Labour Force Survey of Singapore 1988 by the Ministry of Labour showed 87 per cent. Mandarin used in restaurants: 72 ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "1987 1988 1989 64.4 52.9 42.7 31.9 26.9 16.1 16.1 12.5 9.5 7.2 25.9 35.9 44.7 54.4 58.7 66.7 67.1 68.0 69.0 69.1 9.3 10.7 12.0 13.4 13.9 16.9 16.5 ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "0.8 1.0 1.4 2.9 2.3 1.9 2.9 1.3 % 2.7 2.8 0.8 1.0 1.3 2.7 2.1 1.9 2.7 1.3 % 6.8 4.8 0.6 1.9 2.9 2.7 2.6 1.9 2.9 3.9 ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "the Civil Service to be seen and lky/1989/lky1003.doc heard to speak Mandarin. The social status of Mandarin will rise. This will not be easy to achieve. Those in the upper ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19891003",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LAUNCHING CEREMONY OF THE “SPEAK MANDARIN CAMPAIGN” AT THE SINGAPORE CONFERENCE HALL ON TUESDAY, 3 OCTOBER 1989 AT 3",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891003.pdf",
+      "snippet": "Department, Lianhe Bao Limited 50/t/ratio/1st lky/1989/lky1003.doc Table VI ABILITY TO SPEAK MANDARIN: CHINESE MEMBERS OF THE PUBLIC 24 13 15 76 87 85 0 10 20 30 40 50 60 ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['Speak Mandarin Campaign rationale', 'Lee Kuan Yew language policy Mandarin', 'importance of Mandarin in Singapore']",
+    "retrieved=lky19891003#0,lky19891003#1,lky19891003#5,lky19891003#4,lky19891003#2,lky19891003#6",
+    "regenerate: remove or mark as '(my reasoning, not on record)' these unsupported claims: We needed a common language for the Chinese community to replace the fragmentation of different dialect groups. | It is a matter of practical survival and social cohesion; a people divided by mutually unintelligible dialects cannot unite or compete effectively."
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19891003",
+    "lky19780420"
+  ]
+}

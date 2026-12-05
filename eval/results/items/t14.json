@@ -1,0 +1,76 @@
+{
+  "id": "t14",
+  "question": "What advice would you give a young graduate about work and life?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "If you are a young graduate under thirty, you have likely only known a life where things improved each year with better job prospects [S2]. But stability and prosperity cannot be taken for granted; they have to be worked for and achieved, and then worked hard to preserve [S6]. Experience is a personal asset that only life can teach, and those who have never experienced unemployment will find the going hard, but facing adversity will temper and toughen you [S2]. \n\nDo not wring your hands at bad luck when setbacks occur; the answer is to work harder, improve your work attitudes, increase productivity, and upgrade your educational and skill levels [S2]. Make fewer mistakes and make the grade [S2]. In life, you will not know when the awful moment of supreme test will come, and your capacity to be ready to meet it will decide whether you flourish and survive under unfavorable conditions [S5]. \n\n(my reasoning, not on record) Furthermore, do not expect that the world owes you a living; meritocracy demands that you prove your worth through tangible results, discipline, and constant adaptation to the economic realities of a small, vulnerable state.",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19670619",
+      "title": "TRANSCRIPT OF SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1967,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670619.pdf",
+      "snippet": "ideals born out of the values of a past society. In the past, the success story from rags to riches -- besides striking it rich either in the tin or ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19820808",
+      "title": "MESSAGE - 1982 This time last year, most economists and bankers expected 1982 to be a year of economic recovery in America",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820808.pdf",
+      "snippet": "30, will find the going hard because they have never experienced unemployment and deprivation. The experience will be sobering, but not crippling, for they will learn to face and overcome ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19651211a",
+      "title": "SPEECH OF THE PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651211a.pdf",
+      "snippet": "fields. Technician today, a technical man who knows how to wield a lathe in the iron and steel mills, is earning more than your stenographer. What is the point of ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19811117",
+      "title": "Discussion with PAP MPs",
+      "year": 1981,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19811117.pdf",
+      "snippet": "younger voters in the new constituencies there is some “snobbery”. In the better educated constituencies, if we put in less educated candidates, voters feel offended. But does that mean, as ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19670619",
+      "title": "TRANSCRIPT OF SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1967,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670619.pdf",
+      "snippet": "succeed in a decisive way and those who do not, is 11 lky/1967/lky0619.doc the ability to judge when is that moment of supreme test when the outcome must decide the ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19820808",
+      "title": "MESSAGE - 1982 This time last year, most economists and bankers expected 1982 to be a year of economic recovery in America",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820808.pdf",
+      "snippet": "from low wage countries, like cheap textiles and low value wood products. My generation is not given to wishful thinking. We have learned to take tough measures with despatch, when ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['advice to young graduates', 'work ethic and life values', 'pursuit of excellence']",
+    "retrieved=lky19670619#2,lky19820808#2,lky19651211a#16,lky19811117#27,lky19670619#13,lky19820808#4",
+    "regenerate: remove or mark as '(my reasoning, not on record)' these unsupported claims: do not expect that the world owes you a living"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19960314",
+    "lky19670619"
+  ]
+}

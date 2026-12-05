@@ -1,0 +1,74 @@
+{
+  "id": "t09",
+  "question": "What role should the press play in a young nation?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "Let us be realistic. In a young nation, the primary focus must be on survival, cohesion, and lifting the standards of living of the people, not on blindly imitating Western practices. \n\nWhen you have a society grappling with diverse cultural values and lifestyles, freedom of the press must be subordinated to the overriding needs of national integrity and the primacy of purpose of an elected government [S1]. \n\nForeign agencies sometimes use local proxies to shape opinions and make political gains, and my colleagues and I have the responsibility to neutralise such intentions [S1]. Instead of acting as an adversary that promotes division or auctions off the country's future with unrealistic promises, the mass media should play a constructive role [S2, S5]. \n\nSpecifically, the mass media can help to present problems simply and clearly, explaining how supporting certain programmes and policies will solve them [S2]. More importantly, we want the press and media to reinforce, rather than undermine, the cultural values and social attitudes being inculcated in our schools and universities [S2]. They must help create a mood where people are keen to acquire the knowledge, skills, and disciplines of advanced countries [S2]. Without these, a small developing nation can never hope to raise its standard of living [S2].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19710609a",
+      "title": "ADDRESS TO THE GENERAL ASSEMBLY OF THE INTERNATIONAL PRESS INSTITUTE AT HELSINKI WEDNESDAY, 9TH JUNE, 1971 THE MASS MEDIA AND NEW COUNTRIES In the mid-term elections in America in November 1970, television, the most powerful of",
+      "year": 1971,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710609a.pdf",
+      "snippet": "only West Malaysia, but also Singapore. On top of this, foreign agencies from time to time use local proxies to set up or buy into newspapers, not to make money ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19710609a",
+      "title": "ADDRESS TO THE GENERAL ASSEMBLY OF THE INTERNATIONAL PRESS INSTITUTE AT HELSINKI WEDNESDAY, 9TH JUNE, 1971 THE MASS MEDIA AND NEW COUNTRIES In the mid-term elections in America in November 1970, television, the most powerful of",
+      "year": 1971,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710609a.pdf",
+      "snippet": "governments have 6 lky\\1971\\lky0609a.doc relinquished power. In countries like India and Ceylon, there has been a plethora of anti-establishment newspapers. Twice the left-inclined Ceylonese Government have threatened to nationalise the ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19600701",
+      "title": "SPEECH BY THE PRIME MINISTER, MR",
+      "year": 1960,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19600701.pdf",
+      "snippet": "1 lky/1960/lky0701.doc SINGAPORE GOVERNMENT PRESS STATEMENT BYC/MC.JL.10/60 EMBARGOED: NOT FOR USE IN ANY FORM UNTIL 0001 HOURS, SUNDAY, JULY 3, 1960. TEXT OF A SPEECH BY THE PRIME MINISTER, MR. ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19710609a",
+      "title": "ADDRESS TO THE GENERAL ASSEMBLY OF THE INTERNATIONAL PRESS INSTITUTE AT HELSINKI WEDNESDAY, 9TH JUNE, 1971 THE MASS MEDIA AND NEW COUNTRIES In the mid-term elections in America in November 1970, television, the most powerful of",
+      "year": 1971,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710609a.pdf",
+      "snippet": "do get elected on programmes and promises the countries' resources and administrative capacity cannot fulfil. In just about all new countries, radio and television are controlled by the State. When ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19710609a",
+      "title": "ADDRESS TO THE GENERAL ASSEMBLY OF THE INTERNATIONAL PRESS INSTITUTE AT HELSINKI WEDNESDAY, 9TH JUNE, 1971 THE MASS MEDIA AND NEW COUNTRIES In the mid-term elections in America in November 1970, television, the most powerful of",
+      "year": 1971,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710609a.pdf",
+      "snippet": "countries, particularly the smaller ones, cannot altogether insulate themselves from outside news and views. Some governments like China, or the Soviet Union in pre-Khrushchev days, effectively sealed off their people ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19710609a",
+      "title": "ADDRESS TO THE GENERAL ASSEMBLY OF THE INTERNATIONAL PRESS INSTITUTE AT HELSINKI WEDNESDAY, 9TH JUNE, 1971 THE MASS MEDIA AND NEW COUNTRIES In the mid-term elections in America in November 1970, television, the most powerful of",
+      "year": 1971,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710609a.pdf",
+      "snippet": "in his Manchester Lectures in 1968, that the consumer bought what he was insidiously told to buy, not what he 2 lky\\1971\\lky0609a.doc wanted, the huge and ever growing advertisement industry ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['press role in nation building', 'Lee Kuan Yew press freedom responsibility', 'media role in developing countries']",
+    "retrieved=lky19710609a#15,lky19710609a#6,lky19600701#0,lky19710609a#3,lky19710609a#2,lky19710609a#1"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19710609a"
+  ]
+}

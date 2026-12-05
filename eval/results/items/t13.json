@@ -1,0 +1,75 @@
+{
+  "id": "t13",
+  "question": "How did you view Japan's role in Asia?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "Japan is an economic superpower with a disciplined social system, strong administration, and efficient business management [S1, S3]. Her success is no flash in the pan [S1]. Following the Second World War and the shifts in the Cold War, the United States helped Japan re-industrialise by transferring technology, injecting capital, and opening American markets [S2]. \n\nJapan, along with the newly industrialising economies, provides funds, technology, management, and know-how to the region [S4]. Investments from more technologically advanced tiers act as transmission belts, passing economic growth and dynamism down to ASEAN and other developing countries [S4]. \n\nHowever, Japan's role must evolve. She has to move away from export-led growth to domestic demand, balance her trade, and open her markets to help revitalise the international economic system and counter protectionism [S1]. Furthermore, if Japan wants to be fully accepted by the international community, she must moderate her emphasis on her uniqueness and allay deep-seated regional fears of a revival of her militarism [S1, S3]. A stronger Japan should take on a broader economic and political role internationally [S1].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19870615",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 20TH ASEAN MINISTERIAL MEETING ON 15 JUN 87 AT MARINA MANDARIN HOTEL \"ASEAN IN A CHANGING WORLD\" It is my pleasure to welcome the ASEAN Foreign Ministers to their ann",
+      "year": 1987,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19870615.pdf",
+      "snippet": "the American market is our most important. A lost of American elan will have serious consequences for us. If serious economic problems plague the US economy, we shall have trouble ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19920520",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE PACIFIC CANADA LECTURE IN PACIFIC BALLROOM, HOTEL VANCOUVER, 20 MAY 1992 THE DESTINY OF THE PACIFIC RIM Two cultures My theme is: The Destiny of the Pacific Rim T",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920520.pdf",
+      "snippet": "2015. How has this come about, that their prospects are so good? Japan was devastated at the end of World War II and faced a bleak future. Japan’s fortune changed ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19941117",
+      "title": "ASAHI forum, Tokyo",
+      "year": 1994,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19941117.pdf",
+      "snippet": "1 lky\\1994\\lky1017.doc Release No.: 37/NOV. 02-2/94/11/17 SPEECH BY MR. LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE AT THE “CREATE 21”, ASAHI FORUM, TOKYO, 17 NOVEMBER 1994 “JAPAN’S ROLE IN THE ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19920520",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE PACIFIC CANADA LECTURE IN PACIFIC BALLROOM, HOTEL VANCOUVER, 20 MAY 1992 THE DESTINY OF THE PACIFIC RIM Two cultures My theme is: The Destiny of the Pacific Rim T",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920520.pdf",
+      "snippet": "in ASEAN. NIE investments in three ASEAN countries (Indonesia, Malaysia, Thailand) have grown rapidly and by 1988 accounted for 31 per cent of all foreign investments, marginally above the Japanese, ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19920520",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE PACIFIC CANADA LECTURE IN PACIFIC BALLROOM, HOTEL VANCOUVER, 20 MAY 1992 THE DESTINY OF THE PACIFIC RIM Two cultures My theme is: The Destiny of the Pacific Rim T",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920520.pdf",
+      "snippet": "to quality, and the ease with which Japan acquires technology developed by others give Japan an overwhelming advantage. He concluded that there should be a US-EC bloc which says no ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19920520",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE PACIFIC CANADA LECTURE IN PACIFIC BALLROOM, HOTEL VANCOUVER, 20 MAY 1992 THE DESTINY OF THE PACIFIC RIM Two cultures My theme is: The Destiny of the Pacific Rim T",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920520.pdf",
+      "snippet": "a further stimulus to these same countries but especially to Japan and Thailand. 8 lky\\1992\\lky0520.doc And before the end of the 1990s, a new government in Burma in place of ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['Lee Kuan Yew Japan role Asia', 'Lee Kuan Yew Japan economic development', 'Lee Kuan Yew Japan regional security']",
+    "retrieved=lky19870615#3,lky19920520#2,lky19941117#0,lky19920520#4,lky19920520#8,lky19920520#7"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19941117",
+    "lky19670321"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "t11",
+  "question": "What advice did you give to lawyers about the rule of law?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "When I addressed the Law Society of Singapore, I pointed out that democratic government requires more than just the government bearing the responsibility of shaping public attitudes and opinion [S6]. Leadership at all levels, particularly within professional groups like lawyers, must play their part in educating the people and helping create a climate where difficult problems can be met with practical solutions [S6]. A successful system demands that professional leadership possesses the will for self-discipline and the strength to shoulder responsibilities not only for their own members, but for society as a whole [S6].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19581008",
+      "title": "SPEECH BY MR LEE KUAN YEW ON THE PRESERVATION OF PUBLIC SECURITY ORDINANCE (P",
+      "year": 1958,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19581008.pdf",
+      "snippet": "lives and liberty of people, be they its citizens or not. And I say now for the benefit of all that a P.A.P. Government will not allow these powers to ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19650404",
+      "title": "BROADCAST BY THE ABC FROM ADELAIDE ON 4TH APRIL, 1965, RECORDED ON 30TH MARCH 1965",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650404.pdf",
+      "snippet": "1 lky\\1965\\lky0404.doc TRANSCRIPT OF THE \"MEET THE PRESS\" SESSION AT ADELAIDE, AUSTRALIA, FOR THE PRIME MINISTER OF SINGAPORE, MR. LEE KUAN YEW, FOR BROADCAST BY THE ABC FROM ADELAIDE ON ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19581008",
+      "title": "SPEECH BY MR LEE KUAN YEW ON THE PRESERVATION OF PUBLIC SECURITY ORDINANCE (P",
+      "year": 1958,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19581008.pdf",
+      "snippet": "1 lky\\1958\\lky1008.doc 8TH OCTOBER 1958 SPEECH BY MR LEE KUAN YEW ON THE PRESERVATION OF PUBLIC SECURITY ORDINANCE (P.P.S.O.) INTRODUCTION We welcome the form in which the extension to the ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19650527",
+      "title": "SPEECH BY SINGAPORE'S PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650527.pdf",
+      "snippet": "this Chamber - let it not be insinuated, let it not be sowed insidiously in the Malay press to the Malaya in the kampongs, in Jawi. I would like, Mr. ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19800120",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE PAP 25TH ANNIVERSARY RALLY HELD AT THE NATIONAL THEATRE ON 20 JAN 1980 HISTORY IS NOT MADE THE WAY IT IS WRITTEN To understand the present and anticipate the future, one mu",
+      "year": 1980,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800120.pdf",
+      "snippet": "1 lky\\1980\\lky0120.doc SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE PAP 25TH ANNIVERSARY RALLY HELD AT THE NATIONAL THEATRE ON 20 JAN 1980 HISTORY IS NOT MADE ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19770326",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR",
+      "year": 1977,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770326.pdf",
+      "snippet": "1 lky/1977/lky0326.doc ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE ANNUAL DINNER ON THE LAW SOCIETY OF SINGAPORE, HELD AT THE SHANGRI-LA HOTEL, ON 26TH MARCH, 1977 ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['Lee Kuan Yew rule of law lawyers', 'Lee Kuan Yew legal profession ethics', 'Lee Kuan Yew speech lawyers rule of law']",
+    "retrieved=lky19581008#11,lky19650404#0,lky19581008#0,lky19650527#4,lky19800120#0,lky19770326#0"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19770326"
+  ]
+}

@@ -1,0 +1,14 @@
+openai>=1.40
+rank-bm25>=0.2.2
+numpy>=1.26
+pypdf>=4.0
+requests>=2.31
+pyyaml>=6.0
+python-dotenv>=1.0
+streamlit>=1.36
+pytest>=8.0
+reportlab>=4.0
+sentence-transformers>=3.0   # local embeddings (installs torch)
+# Optional OCR for scanned PDFs (also needs: brew install tesseract poppler)
+# pdf2image>=1.17
+# pytesseract>=0.3.10

@@ -1,0 +1,77 @@
+{
+  "id": "t07",
+  "question": "What is your view on productivity and the role of trade unions?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "Productivity is not a matter of chance; habits that make for high productivity in workers are the result of deliberate training and leadership [S1]. In Singapore, our union leaders have accepted that productivity is of mutual benefit to management and to workers [S1]. \n\nOld-fashioned notions that managers are out to exploit workers are irrelevant in today’s industrial climate, and equally outmoded are management views that trade unionists are troublemakers [S4]. These are mindsets of the past that must be banished to build relationships of confidence and cooperation [S4]. \n\nTop management must take a personal and direct interest in the productivity drive, utilizing training programmes from the National Productivity Board to improve leadership and manmanagement skills [S3]. Furthermore, workers who lack basic education should be encouraged to attend BEST classes, and companies should organize Work Excellence Committees and QC circles [S1, S3]. \n\nHowever, surveys have shown that many Singaporeans still exhibit a fear of being disliked by fellow workers for doing their job well, which discourages higher performance and protects mediocrity [S4]. Workers must understand that group interests are advanced when each individual strives to achieve their best [S4]. Teamwork, good human relations, and the striving for improvements are values that managers and grassroots union leaders must inculcate by personal example [S1, S4].",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19831101",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE INAUGURATION OF THE PRODUCTIVITY MONTH ‘ 83 AT THE SINGAPORE CONFERENCE HALL ON 1 NOV 83 Productivity: Time For Action Habits that make for high productivity in workers are the resu",
+      "year": 1983,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19831101.pdf",
+      "snippet": "should use the training programmes of the National Productivity Board to get managers and supervisors trained in leadership, motivation, communication and other manmanagement skills. Workers who lack basic education should ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19820808",
+      "title": "MESSAGE - 1982 This time last year, most economists and bankers expected 1982 to be a year of economic recovery in America",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820808.pdf",
+      "snippet": "second half of 1976. The major growth sectors were transport and communication (which contributed 32 per cent to the total real GDP growth), financial and business services (28 per cent), ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19831101",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE INAUGURATION OF THE PRODUCTIVITY MONTH ‘ 83 AT THE SINGAPORE CONFERENCE HALL ON 1 NOV 83 Productivity: Time For Action Habits that make for high productivity in workers are the resu",
+      "year": 1983,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19831101.pdf",
+      "snippet": "to develop team spirit. Productivity habits must become a part of the Singaporean work ethos. In factories, offices or shops, managers and grassroots union leaders must set the example. Then ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19831101",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE INAUGURATION OF THE PRODUCTIVITY MONTH ‘ 83 AT THE SINGAPORE CONFERENCE HALL ON 1 NOV 83 Productivity: Time For Action Habits that make for high productivity in workers are the resu",
+      "year": 1983,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19831101.pdf",
+      "snippet": "increase productivity. Teamwork, good human relations and the striving for improvements are values which they can best inculcate by example. The climate for productivity has improved. Workers and union leaders ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19890808",
+      "title": "MESSAGE (8 August 1989)",
+      "year": 1989,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19890808.pdf",
+      "snippet": "between 7.5 and 8.5% this year. The business community shares similar sentiments. The latest survey of business expectations shows that manufacturers and businessmen in the services sectors expect the business ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19690424",
+      "title": "Smuts Memorial lecture, Cambridge",
+      "year": 1969,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19690424.pdf",
+      "snippet": "in and rapid growth will be achieved. Their present backwardness can be the very reason for high growth rates. Japan, Hong Kong and Taiwan, have had very high growth rates. ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['productivity and trade unions', 'role of NTUC in Singapore', 'industrial relations and economic growth']",
+    "retrieved=lky19831101#3,lky19820808#9,lky19831101#2,lky19831101#4,lky19890808#9,lky19690424#23"
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19831101",
+    "lky19731030",
+    "lky19640408",
+    "lky19610501"
+  ]
+}

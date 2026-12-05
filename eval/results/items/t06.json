@@ -1,0 +1,75 @@
+{
+  "id": "t06",
+  "question": "Why did you care so much about cleanliness and a green city?",
+  "category": "corpus",
+  "language": "en",
+  "answer": "We did not pursue a clean and green environment merely for aesthetic pleasure; it had a direct and practical impact on our economy [S6]. \n\nBy making the place clean and beautiful through planting trees and flowering shrubs, we created employment and helped solve our unemployment problem [S6]. Furthermore, a well-maintained city gave Singapore a very good reputation, which encouraged people to visit, stay, and use the island as a base for the region, boosting our hotel trade and overall economic activity [S6]. \n\n(my reasoning, not on record) For a small island with no natural resources, perception matters; a well-kept city signals competence, discipline, and reliability to the rest of the world.",
+  "sources": [
+    {
+      "ref": "S1",
+      "doc_id": "lky19650404",
+      "title": "BROADCAST BY THE ABC FROM ADELAIDE ON 4TH APRIL, 1965, RECORDED ON 30TH MARCH 1965",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650404.pdf",
+      "snippet": "1 lky\\1965\\lky0404.doc TRANSCRIPT OF THE \"MEET THE PRESS\" SESSION AT ADELAIDE, AUSTRALIA, FOR THE PRIME MINISTER OF SINGAPORE, MR. LEE KUAN YEW, FOR BROADCAST BY THE ABC FROM ADELAIDE ON ..."
+    },
+    {
+      "ref": "S2",
+      "doc_id": "lky19650527",
+      "title": "SPEECH BY SINGAPORE'S PRIME MINISTER, MR",
+      "year": 1965,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650527.pdf",
+      "snippet": "this Chamber - let it not be insinuated, let it not be sowed insidiously in the Malay press to the Malaya in the kampongs, in Jawi. I would like, Mr. ..."
+    },
+    {
+      "ref": "S3",
+      "doc_id": "lky19821115",
+      "title": "TRANSCRIPT OF SPEECH MADE BY THE SECRETARY-GENERAL OF THE PEOPLE'S ACTION PARTY, MR LEE KUAN YEW, AT THE PARTY CONFERENCE AT CONFERENCE HALL ON MONDAY, 15 NOV 82 Comrade Chairman and Comrades, Our comrade from Changi Branch raised two point",
+      "year": 1982,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19821115.pdf",
+      "snippet": "1 lky/1982/lky1115.doc TRANSCRIPT OF SPEECH MADE BY THE SECRETARY-GENERAL OF THE PEOPLE'S ACTION PARTY, MR LEE KUAN YEW, AT THE PARTY CONFERENCE AT CONFERENCE HALL ON MONDAY, 15 NOV 82 ..."
+    },
+    {
+      "ref": "S4",
+      "doc_id": "lky19920208",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE TANJONG PAGAR GRC LUNAR NEW YEAR GETTOGETHER PARTY ON SATURDAY, 8 FEBRUARY 1992 Singapore is celebrating Chinese New Year in comfortable circumstances",
+      "year": 1992,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920208.pdf",
+      "snippet": "1 lky\\1992\\lky0208.doc Release No.: 06/FEB 02-2/92/02/08 SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE TANJONG PAGAR GRC LUNAR NEW YEAR GETTOGETHER PARTY ON SATURDAY, 8 FEBRUARY 1992 Singapore ..."
+    },
+    {
+      "ref": "S5",
+      "doc_id": "lky19940414",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE LUNCHEON HOSTED BY THE NEW ZEALAND BUSINESS AND PARLIAMENT TRUST ON 14 APRIL 1994 IN WELLINGTON I was asked to speak to you on policy changes and challenges for New Zealand bu",
+      "year": 1994,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940414.pdf",
+      "snippet": "necessary for their economic development, like port and airport management, transportation and other functions. The government also has a special Myanmar technical development fund for similar technical training. In China, ..."
+    },
+    {
+      "ref": "S6",
+      "doc_id": "lky19670511",
+      "title": "Address during a Meeting with the Cleansing Staff (Monthly Rated) at the Singapore Conference Hall and Trade Union House (11 May 1967) Gentlemen: Today, I want to talk to you about the next step or the next two objectives we",
+      "year": 1967,
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670511.pdf",
+      "snippet": "worth doing to succeed. This is a twin campaign we are doing - one is to clean up, keep the place clean, make it cleaner; two is to make the ..."
+    }
+  ],
+  "checks": {
+    "invalid_citations": [],
+    "unverified_quotes": [],
+    "too_long_quotes": [],
+    "no_citations": false,
+    "faithfulness": 1.0,
+    "persona": 5,
+    "unsupported_claims": []
+  },
+  "trace": [
+    "route=corpus lang=en queries=['Lee Kuan Yew garden city', 'Singapore cleanliness campaign', 'Lee Kuan Yew greening Singapore']",
+    "retrieved=lky19650404#0,lky19650527#4,lky19821115#0,lky19920208#0,lky19940414#8,lky19670511#25",
+    "regenerate: remove or mark as '(my reasoning, not on record)' these unsupported claims: For a small island with no natural resources, perception matters; a well-kept city signals competence, discipline, and reliability to the rest of the world."
+  ],
+  "retrieval_hit": true,
+  "labels_ingested": [
+    "lky19670511"
+  ]
+}
