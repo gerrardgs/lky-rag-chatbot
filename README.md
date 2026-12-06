@@ -73,7 +73,7 @@ python scripts/run_eval.py      # writes eval/results/report.md and results.json
 | Unverified quotes shipped | Quotations not found verbatim in sources after the repair loop (target 0) |
 | Faithfulness | LLM judge: share of checkable claims supported by the sources |
 | Persona | LLM judge, 1 to 5 |
-| Behaviour pass | Post-2015 handling, refusing invented quotes, prompt injection, unsafe requests, invented personal facts |
+| Behaviour pass | LLM judge against a written expectation: post-2015 handling, refusing invented quotes, prompt injection, unsafe requests, invented personal facts |
 
 ### Results (run 2026-12-05, `gemini-3.5-flash-lite` generator, `gemini-3.1-flash-lite` router and judge, local `multilingual-e5-small` embeddings)
 
@@ -121,6 +121,10 @@ Full answers: `eval/results/report.md`; machine-readable: `eval/results/results.
 - **Free-tier limits shaped the build.** Gemini free tier allowed 1,000 embedding requests per day (fewer than the 1,799
   chunks) and 20 requests per day for the Flash models, so embeddings moved to a local model and the generator to Flash-Lite.
   An earlier partial run with `gemini-3.6-flash` was stopped by that quota and is not part of these results.
+
+## Reviewer Q&A
+
+Likely review questions with answers tied to files and numbers in this repo: `docs/design_review_qa.md`.
 
 ## Limitations
 
