@@ -5,7 +5,7 @@ geopolitics, history and other topics in the voice of Lee Kuan Yew, grounded in 
 with RAG and an evaluation harness.
 
 It is an **AI simulation, not Lee Kuan Yew**. Every factual sentence carries a source citation,
-quotation marks are allowed only for words that appear verbatim in the cited speech (checked in code),
+quotation marks are allowed only for words that appear verbatim in the retrieved speeches (checked in code),
 and anything not on record is labelled "(my reasoning, not on record)".
 
 ## How it works
@@ -30,7 +30,8 @@ flowchart LR
    is set, fused with reciprocal rank fusion across all query variants. Top 6 chunks become sources S1 to S6.
 3. **Grounded persona generation**: first person, his pragmatic voice, every factual sentence cited, one quotation of
    at most 25 words, events after 23 March 2015 flagged as after his lifetime.
-4. **Verification**: code checks that citation ids exist and that every quotation is word for word in a cited chunk.
+4. **Verification**: code checks that citation ids exist and that every quotation of 4 or more words is word for word
+   in one of the retrieved source chunks (not necessarily the one cited next to it).
    An LLM judge lists unsupported claims and scores faithfulness and persona. One regeneration fixes problems; if a
    quotation still cannot be verified, its quotation marks are removed and it is labelled as paraphrase.
 
@@ -48,6 +49,8 @@ flowchart LR
 - Scanned PDFs without a text layer are skipped and reported, or OCR'd when `pytesseract` and `pdf2image` are installed.
 
 ## Quick start
+
+Python 3.10 or newer (developed on 3.10, also run on 3.14 on macOS).
 
 ```bash
 pip install -r requirements.txt
@@ -80,7 +83,7 @@ Index: 90 of 90 speeches extracted (0 scans skipped), 302,946 words, 1,799 chunk
 |---|---|
 | Retrieval hit@6 (weak labels) | 0.80 (12 of 15) |
 | Answers with valid citations | 15 of 15 |
-| Unverified quotes shipped | 0 |
+| Unverified quotes shipped | 0 (the final answers use no quotation marks at all) |
 | Faithfulness (LLM judge) | 1.00 mean |
 | Persona (LLM judge, 1 to 5) | 5.0 mean |
 | Indonesian question answered in Indonesian | yes |
@@ -90,7 +93,9 @@ Full answers: `eval/results/report.md`; machine-readable: `eval/results/results.
 
 ### Manual audit (what the numbers hide)
 
-- **The LLM judge is lenient.** Every answer got faithfulness 1.0 and persona 5, which is not credible on its own. I checked
+- **The LLM judge is lenient.** Every final answer got faithfulness 1.0 and persona 5, which is not credible on its own.
+  The scores are measured after the repair loop: on the first draft the judge flagged unsupported claims in 4 of 15
+  answers (t02, t04, t06, t14), and those were regenerated once. No draft needed a quote repair. I checked
   six specific claims by hand against the extracted speech text (bilingualism as "FORTRAN, COBOL" in one calculator; press
   freedom "subordinated" to national integrity, Helsinki 1971; recruiting orchestra musicians from abroad; "put Singapore
   together again"; Confrontation ending under Suharto; and the cooperate / reconcile / set aside approach to defence ties with
@@ -109,6 +114,10 @@ Full answers: `eval/results/report.md`; machine-readable: `eval/results/results.
   Next step: a rule and a check against long near-verbatim overlaps.
 - **Titles.** The title heuristic cuts some PDF titles at "MR." (for example "SPEECH BY THE PRIME MINISTER, MR"). Cosmetic; the
   doc id and link are always correct.
+- **Quote repair missed mixed quotation marks.** A final code audit found that the last-resort repair only
+  removed matching pairs ("..." or “...”), while detection also accepts mixed pairs, so an unverifiable quote
+  written with mixed marks could have shipped. Fixed and covered by a test. The evaluation run was not
+  affected (0 unverified quotes shipped).
 - **Free-tier limits shaped the build.** Gemini free tier allowed 1,000 embedding requests per day (fewer than the 1,799
   chunks) and 20 requests per day for the Flash models, so embeddings moved to a local model and the generator to Flash-Lite.
   An earlier partial run with `gemini-3.6-flash` was stopped by that quota and is not part of these results.

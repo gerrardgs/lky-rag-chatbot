@@ -171,3 +171,11 @@ def test_grouped_citations_are_parsed():
     ans = "Mandarin had to gain status [S4, S6]. Dialects dominated [S1]. Wrong one [S2; S9]."
     assert verify.citations(ans) == [4, 6, 1, 2, 9]
     assert verify.invalid_citations(ans, 6) == [9]
+
+
+def test_strip_quote_marks_handles_mixed_marks():
+    bad = "He said \u201cwe will build a great harbour city\" and left [S1]."
+    q = "we will build a great harbour city"
+    out = verify.strip_quote_marks(bad, [q])
+    assert out == "He said we will build a great harbour city (paraphrase) and left [S1]."
+    assert verify.quotes(out) == []

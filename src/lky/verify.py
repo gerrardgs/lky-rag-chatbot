@@ -39,6 +39,6 @@ def too_long_quotes(answer: str, max_words: int) -> list[str]:
 def strip_quote_marks(answer: str, bad: list[str]) -> str:
     """Last resort: turn an unverifiable quotation into marked paraphrase instead of shipping a fake quote."""
     for q in bad:
-        for open_, close in (('"', '"'), ("“", "”")):
-            answer = answer.replace(f"{open_}{q}{close}", f"{q} (paraphrase)")
+        # Any pairing of straight and curly marks, the same pairs QUOTE_RE detects.
+        answer = re.sub(r"[\"“”]" + re.escape(q) + r"[\"“”]", lambda _: f"{q} (paraphrase)", answer)
     return answer
